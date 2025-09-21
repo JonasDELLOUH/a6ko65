@@ -1,0 +1,130 @@
+{
+  "project_info": {
+    "project_number": "790057729857",
+    "project_id": "a6ko-9ef37",
+    "storage_bucket": "a6ko-9ef37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790057729857:android:502678aea35774d23d6bc0",
+        "android_client_info": {
+          "package_name": "com.avatech.a6ko"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "790057729857-97qefb86id47ht0h2b5bh9s837vj1ash.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.avatech.a6ko",
+            "certificate_hash": "06c1b4d33a3ca3b8ad9e2ba9e7e5f2ee0167ad5b"
+          }
+        },
+        {
+          "client_id": "790057729857-c86c4eulknvsargh4subf4lgrc96os58.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.avatech.a6ko",
+            "certificate_hash": "cc036162c2bd9459da03adcd0f281fe58a172417"
+          }
+        },
+        {
+          "client_id": "790057729857-cqbdt5uf1d45iiush9rmsnfh3cl30go0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.avatech.a6ko",
+            "certificate_hash": "2b0603b30d93778a03bcde8e64df12885605e4fe"
+          }
+        },
+        {
+          "client_id": "790057729857-iidqe28to1hpmo4e3dkt55hmhgf27fgl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX5i-OtWRsuxyyCIIUTqD17nra-X0K-ms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "790057729857-iidqe28to1hpmo4e3dkt55hmhgf27fgl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "790057729857-i1ha793n3vadqb69u1eqbi6pg13e4k5r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.avatech.a6ko"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790057729857:android:312232ba1bced9d23d6bc0",
+        "android_client_info": {
+          "package_name": "com.avotech.a6ko"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "790057729857-3odlh8ms1jfihlosga1tqi2r129dgvqg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.avotech.a6ko",
+            "certificate_hash": "06c1b4d33a3ca3b8ad9e2ba9e7e5f2ee0167ad5b"
+          }
+        },
+        {
+          "client_id": "790057729857-gmkm3li3cf78d981bppra3l86312socg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.avotech.a6ko",
+            "certificate_hash": "cc036162c2bd9459da03adcd0f281fe58a172417"
+          }
+        },
+        {
+          "client_id": "790057729857-s3buhv9d8so8unosvvr57u5jfjbqkea6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.avotech.a6ko",
+            "certificate_hash": "2b0603b30d93778a03bcde8e64df12885605e4fe"
+          }
+        },
+        {
+          "client_id": "790057729857-iidqe28to1hpmo4e3dkt55hmhgf27fgl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX5i-OtWRsuxyyCIIUTqD17nra-X0K-ms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "790057729857-iidqe28to1hpmo4e3dkt55hmhgf27fgl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "790057729857-i1ha793n3vadqb69u1eqbi6pg13e4k5r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.avatech.a6ko"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

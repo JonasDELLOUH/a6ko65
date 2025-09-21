@@ -1,0 +1,87 @@
+name: a6ko
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.2+8
+
+environment:
+  sdk: ^3.6.2
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  curved_navigation_bar: 
+  card_swiper: 
+  google_sign_in: 
+  http: 
+
+  flutter_secure_storage: 
+  flutter_slidable:
+  image_picker:
+  flutter_stripe: null
+  dio: 
+  dio_cache_interceptor: 
+#  flutter_web_auth:
+  shared_preferences:
+  flutter_cache_manager: 
+  cached_network_image: 
+  skeletons: 
+  provider: 
+  flutter_launcher_icons: 
+  badges: 
+  intl_phone_field: 
+  fluttertoast: 
+  connectivity_plus:
+  firebase_core: 
+  firebase_messaging: 
+  intl: 
+  firebase_analytics: 
+#  flutter_local_notifications: ^18.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  remove_alpha_ios: true
+#  image_path: "assets/images/logo2.png"
+  image_path: "assets/images/a6ko_rond_1024.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+  macos:
+    generate: true
+#    image_path: "assets/images/logo2.png"
+    image_path: "assets/images/a6ko_rond_1024.png"
+
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Helvetica
+      fonts:
+        - asset: fonts/Helvetica.ttf
+        - asset: fonts/Helvetica-Bold.ttf
+        - asset: fonts/Gilroy-Bold.ttf
+        - asset: fonts/Gilroy-Medium.ttf
+        - asset: fonts/Gilroy-Regular.ttf
+        - asset: fonts/Gilroy-Light.ttf
+        - asset: fonts/Gilroy-Black.ttf
